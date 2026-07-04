@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riwayat | Premium Handcrafted Luxury Gifts & Wedding Hampers</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Discover Riwayat's exquisite range of premium handcrafted luxury gifts. Tailored with love and wrapped in tradition. Perfect for royal weddings, corporate client gifting, and life's memorable celebrations. Sent from Chandigarh, delivered across India.">
+  <meta name="keywords" content="luxury gifting, wedding hampers india, handcrafted gifts, corporate gifts, personalized hampers, premium return gifts, boutique gifting chandigarh">
+  <meta name="author" content="Riwayat Gifting">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://riwayatgifting.com/">
+  <meta property="og:title" content="Riwayat | Handcrafted Luxury Gifts & Wedding Hampers">
+  <meta property="og:description" content="Bespoke luxury hampers that carry love, warmth & tradition. Explore our wedding collections, festive boxes, and custom corporate packages.">
+  <meta property="og:image" content="assets/images/hero_bg.png">
+
+  <!-- Favicon / Tab Bar Logo -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="shortcut icon" href="assets/images/logo.png" type="image/png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="progress" aria-hidden="true"></div>
+
+  <!-- Custom Cursor Glow Spotlight -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- LUXURY PRELOADER -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo-wrapper">
+        <img src="assets/images/logo.png" alt="Riwayat" class="preloader-logo">
+      </div>
+      <h2 class="preloader-title gold-text">RIWAYAT</h2>
+      <div class="preloader-progress-bar">
+        <div class="preloader-progress" id="preloaderProgress"></div>
+      </div>
+      <div class="preloader-percentage" id="preloaderPercentage">0%</div>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="logo-container" aria-label="Riwayat Homepage">
+        <img src="assets/images/logo.png" alt="Riwayat Logo" class="brand-logo">
+        <span class="brand-name">RIWAYAT</span>
+      </a>
+      
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="#why-us" class="nav-link">Why Us</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#best-sellers" class="nav-link">Best Sellers</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Desktop Call to Action -->
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-secondary btn-ripple">Order Now</a>
+      </div>
+
+      <!-- Mobile Menu Toggle Burger -->
+      <button class="burger-menu" id="burgerMenu" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+    <!-- Back Option inside mobile form -->
+    <a href="#" class="mobile-nav-link-back" id="mobileNavBack" aria-label="Close Mobile Menu">
+      &larr; Back to Boutique
+    </a>
+    <a href="#home" class="mobile-nav-link">Home</a>
+    <a href="#collections" class="mobile-nav-link">Collections</a>
+    <a href="#why-us" class="mobile-nav-link">Why Us</a>
+    <a href="#process" class="mobile-nav-link">Process</a>
+    <a href="#best-sellers" class="mobile-nav-link">Best Sellers</a>
+    <a href="#gallery" class="mobile-nav-link">Gallery</a>
+    <a href="#faq" class="mobile-nav-link">FAQ</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+    <a href="#contact" class="btn btn-primary mobile-cta btn-ripple">Order Now</a>
+  </nav>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <!-- Background Container for Parallax -->
+      <div class="hero-bg-container">
+        <img class="hero-bg" src="assets/images/hero_bg.png" alt="Luxury gift box wrapped in textured maroon paper with a gold satin ribbon on cream marble" width="1600" height="1000">
+      </div>
+
+      <!-- Floating Traditional Floral Motifs -->
+      <svg class="floating-leaf hero-motif-1" viewBox="0 0 24 24" fill="var(--color-secondary)" aria-hidden="true">
+        <path d="M12 2C12 2 10 4 10 7C10 8 10.5 9 11 9.5C9.5 9 8 8 7.5 6.5C7.5 6.5 5.5 8.5 5.5 11.5C5.5 12.5 6 13.5 6.5 14C5 13.5 3.5 12.5 3 11C3 11 1 13 1 16C1 19 3.5 21.5 6.5 21.5C9.5 21.5 12 19 12 16C12 19 14.5 21.5 17.5 21.5C20.5 21.5 23 19 23 16C23 13 21 11 21 11C20.5 12.5 19 13.5 17.5 14C18 13.5 18.5 12.5 18.5 11.5C18.5 8.5 16.5 6.5 16.5 6.5C16 8 14.5 9 13 9.5C13.5 9 14 8 14 7C14 4 12 2 12 2Z"/>
+      </svg>
+      <svg class="floating-leaf hero-motif-2" viewBox="0 0 24 24" fill="var(--color-secondary)" aria-hidden="true">
+        <path d="M12 2C12 2 10 4 10 7C10 8 10.5 9 11 9.5C9.5 9 8 8 7.5 6.5C7.5 6.5 5.5 8.5 5.5 11.5C5.5 12.5 6 13.5 6.5 14C5 13.5 3.5 12.5 3 11C3 11 1 13 1 16C1 19 3.5 21.5 6.5 21.5C9.5 21.5 12 19 12 16C12 19 14.5 21.5 17.5 21.5C20.5 21.5 23 19 23 16C23 13 21 11 21 11C20.5 12.5 19 13.5 17.5 14C18 13.5 18.5 12.5 18.5 11.5C18.5 8.5 16.5 6.5 16.5 6.5C16 8 14.5 9 13 9.5C13.5 9 14 8 14 7C14 4 12 2 12 2Z"/>
+      </svg>
+      <svg class="floating-leaf hero-motif-3" viewBox="0 0 24 24" fill="var(--color-secondary)" aria-hidden="true">
+        <path d="M12 2C12 2 10 4 10 7C10 8 10.5 9 11 9.5C9.5 9 8 8 7.5 6.5C7.5 6.5 5.5 8.5 5.5 11.5C5.5 12.5 6 13.5 6.5 14C5 13.5 3.5 12.5 3 11C3 11 1 13 1 16C1 19 3.5 21.5 6.5 21.5C9.5 21.5 12 19 12 16C12 19 14.5 21.5 17.5 21.5C20.5 21.5 23 19 23 16C23 13 21 11 21 11C20.5 12.5 19 13.5 17.5 14C18 13.5 18.5 12.5 18.5 11.5C18.5 8.5 16.5 6.5 16.5 6.5C16 8 14.5 9 13 9.5C13.5 9 14 8 14 7C14 4 12 2 12 2Z"/>
+      </svg>
+
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-tagline">Gifts that carry love, warmth & tradition</span>
+          <h1>Every <span class="gold-text">Gift</span><br>Tells a <span class="gold-text">Story</span>.</h1>
+          <p class="hero-subheadline">Luxury handcrafted gifts curated to carry your deepest emotions. Perfect for royal weddings, corporate milestones, and life's most beautiful celebrations.</p>
+          <div class="hero-buttons">
+            <a href="#collections" class="btn btn-primary btn-ripple">Explore Collection</a>
+            <a href="#contact" class="btn btn-link">Get a Custom Quote</a>
+          </div>
+        </div>
+      </div>
+
+
+    </section>
+
+    <!-- TRUST BADGES -->
+    <section class="trust-badges">
+      <div class="container">
+        <div class="badges-grid">
+          <!-- Badge 1 -->
+          <div class="badge-item fade-up">
+            <svg class="badge-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+            </svg>
+            <h3>Made with Love</h3>
+            <p>Thoughtfully curated hampers</p>
+          </div>
+          <!-- Badge 2 -->
+          <div class="badge-item fade-up" style="transition-delay: 0.1s;">
+            <svg class="badge-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 21l8.904-4.873M16.904 9.096L17.813 4 8.904 8.873M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <h3>Handcrafted</h3>
+            <p>Bespoke artisan detailing</p>
+          </div>
+          <!-- Badge 3 -->
+          <div class="badge-item fade-up" style="transition-delay: 0.2s;">
+            <svg class="badge-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+            </svg>
+            <h3>Premium Packaging</h3>
+            <p>Luxury rigid cloth-bound boxes</p>
+          </div>
+          <!-- Badge 4 -->
+          <div class="badge-item fade-up" style="transition-delay: 0.3s;">
+            <svg class="badge-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+            </svg>
+            <h3>Delivered Across India</h3>
+            <p>Express safe-gifting transit</p>
+          </div>
+          <!-- Badge 5 -->
+          <div class="badge-item fade-up" style="transition-delay: 0.4s;">
+            <svg class="badge-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499c.19-.371.74-.371.93 0l2.25 4.384 4.887.708c.414.06.58.56.28.854l-3.536 3.428 1.077 4.79c.092.406-.334.717-.7-.52l-4.384-2.28-4.384 2.28c-.366.19-.792-.12-.7-.52l1.077-4.79-3.536-3.428c-.3-.294-.134-.794.28-.854l4.886-.708 2.25-4.384z" />
+            </svg>
+            <h3>Wedding Specialists</h3>
+            <p>Bespoke royal favors & hampers</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED COLLECTIONS -->
+    <section class="section-padding" id="collections">
+      <div class="container">
+        <span class="hero-tagline text-center">Curated Assortments</span>
+        <h2>Featured Collections</h2>
+        <div class="gold-divider"></div>
+        
+        <div class="collections-grid">
+          <!-- Card 1 -->
+          <article class="collection-card fade-up">
+            <div class="collection-img-wrapper">
+              <img class="collection-img" src="assets/images/collection_wedding.png" alt="Ornate gold bowls and jars filled with saffron and almonds on wedding tray" loading="lazy" width="400" height="440">
+            </div>
+            <div class="collection-info">
+              <h3>Wedding Hampers</h3>
+              <p>A celebration of unions. Custom-designed rigid trays lined with rich velvet, filled with gourmet delicacies and silver keepsakes.</p>
+              <a href="#contact" class="btn-link">Explore Wedding Hampers</a>
+            </div>
+          </article>
+          
+          <!-- Card 2 -->
+          <article class="collection-card fade-up" style="transition-delay: 0.1s;">
+            <div class="collection-img-wrapper">
+              <img class="collection-img" src="assets/images/collection_corporate.png" alt="Premium corporate gift box containing stationery, gold pen, and dark chocolate jar" loading="lazy" width="400" height="440">
+            </div>
+            <div class="collection-info">
+              <h3>Corporate Gifts</h3>
+              <p>Understated executive luxury. Bespoke layouts, premium stationery, and fine dark chocolates carrying your brand's deep gratitude.</p>
+              <a href="#contact" class="btn-link">Explore Executive Collections</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="collection-card fade-up" style="transition-delay: 0.2s;">
+            <div class="collection-img-wrapper">
+              <img class="collection-img" src="assets/images/collection_personalised.png" alt="Engraved walnut wood keepsake box containing premium leather keyholder and customized cards" loading="lazy" width="400" height="440">
+            </div>
+            <div class="collection-info">
+              <h3>Personalised Gifts</h3>
+              <p>Keepsakes engraved with your stories. Premium wooden boxes custom monogrammed with initials and tailored greetings.</p>
+              <a href="#contact" class="btn-link">Explore Monogrammed Keepsakes</a>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="collection-card fade-up">
+            <div class="collection-img-wrapper">
+              <img class="collection-img" src="assets/images/collection_festive.png" alt="Indian festive tray with brass diyas, traditional sweets, dry fruits, and marigolds" loading="lazy" width="400" height="440">
+            </div>
+            <div class="collection-info">
+              <h3>Festive Hampers</h3>
+              <p>Radiant collections filled with light and prosperity. Hand-curated traditional brass boxes, organic diyas, and authentic local sweets.</p>
+              <a href="#contact" class="btn-link">Explore Festive Hampers</a>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="collection-card fade-up" style="transition-delay: 0.1s;">
+            <div class="collection-img-wrapper">
+              <img class="collection-img" src="assets/images/collection_wedding.png" alt="Elegant wedding favors boxes in cream and gold patterns" loading="lazy" width="400" height="440">
+            </div>
+            <div class="collection-info">
+              <h3>Return Favours</h3>
+              <p>Graceful tokens of appreciation. Exquisite small-portion boxes featuring intricate gold foil print motifs for your cherished wedding guests.</p>
+              <a href="#contact" class="btn-link">Explore Return Gifts</a>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="collection-card fade-up" style="transition-delay: 0.2s;">
+            <div class="collection-img-wrapper">
+              <img class="collection-img" src="assets/images/hero_bg.png" alt="Stacked premium rigid gifting boxes in deep wine red colors with gold bows" loading="lazy" width="400" height="440">
+            </div>
+            <div class="collection-info">
+              <h3>Luxury Gift Boxes</h3>
+              <p>Masterful structural design. Cloth-bound rigid boxes, partition inserts, and satin ribbon wrapping tailored to custom dimensions.</p>
+              <a href="#contact" class="btn-link">Explore Luxury Boxes</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE RIWAYAT -->
+    <section class="section-padding" style="background-color: var(--color-bg);" id="why-us">
+      <div class="container">
+        <div class="why-us-split">
+          <!-- Left side: image -->
+          <div class="why-us-image-container fade-up">
+            <img src="assets/images/why_us.png" alt="Hands wrapping a luxury box in deep maroon paper with a perfect gold satin ribbon bow" loading="lazy" width="500" height="625">
+          </div>
+          <!-- Right side: content -->
+          <div class="why-us-content fade-up">
+            <div class="why-us-intro">
+              <span class="hero-tagline">Our Pillars</span>
+              <h2>Crafting Memories, Not Just Packages</h2>
+              <p>At Riwayat, we believe a gift is a vessel of warmth. Every box we bind, every card we seal, and every ribbon we tie is an act of dedication to preserving relationships and celebrating traditions.</p>
+            </div>
+            
+            <div class="why-us-features">
+              <!-- Feature 1 -->
+              <div class="feature-block">
+                <div class="feature-icon-wrapper" aria-hidden="true">
+                  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                  </svg>
+                </div>
+                <div class="feature-text">
+                  <h4>Handcrafted with Love</h4>
+                  <p>Meticulous hands fold, wrap, and garnish each individual box with natural elements.</p>
+                </div>
+              </div>
+              
+              <!-- Feature 2 -->
+              <div class="feature-block">
+                <div class="feature-icon-wrapper" aria-hidden="true">
+                  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                  </svg>
+                </div>
+                <div class="feature-text">
+                  <h4>Premium Packaging</h4>
+                  <p>Textured linen wraps, custom rigid cards, and royal gold foils define our presentation style.</p>
+                </div>
+              </div>
+
+              <!-- Feature 3 -->
+              <div class="feature-block">
+                <div class="feature-icon-wrapper" aria-hidden="true">
+                  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L6.832 19.82a4.5 4.5 0 01-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 011.13-1.897L16.863 4.487zm0 0L19.5 7.125" />
+                  </svg>
+                </div>
+                <div class="feature-text">
+                  <h4>Bespoke Personalisation</h4>
+                  <p>Monogrammed embossing, hot foil initials, and custom greeting calligraphy cards.</p>
+                </div>
+              </div>
+
+              <!-- Feature 4 -->
+              <div class="feature-block">
+                <div class="feature-icon-wrapper" aria-hidden="true">
+                  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 7.5v3m0 0v3m0-3h3m-3 0h-3m-2.25-4.125a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zM4 19.235v-.11a6.375 6.375 0 0112.75 0v.109A12.318 12.318 0 0110.374 21c-2.331 0-4.512-.645-6.374-1.766z" />
+                  </svg>
+                </div>
+                <div class="feature-text">
+                  <h4>Seamless Bulk Executions</h4>
+                  <p>Specially streamlined pipelines for high-volume corporate and wedding timelines.</p>
+                </div>
+              </div>
+
+              <!-- Feature 5 -->
+              <div class="feature-block">
+                <div class="feature-icon-wrapper" aria-hidden="true">
+                  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                  </svg>
+                </div>
+                <div class="feature-text">
+                  <h4>Safe Pan-India Transit</h4>
+                  <p>Partnered with tier-1 luxury couriers to ensure pristine packaging arrives unblemished.</p>
+                </div>
+              </div>
+
+              <!-- Feature 6 -->
+              <div class="feature-block">
+                <div class="feature-icon-wrapper" aria-hidden="true">
+                  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+                  </svg>
+                </div>
+                <div class="feature-text">
+                  <h4>Pure Organic Sourcing</h4>
+                  <p>Fine saffron, organic nuts, handcrafted brass wares, and raw textured handmade papers.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR PROCESS -->
+    <section class="section-padding process-section" id="process">
+      <div class="container">
+        <span class="hero-tagline text-center">Step-by-Step Excellence</span>
+        <h2>How We Create Magic</h2>
+        <div class="gold-divider"></div>
+
+        <div class="process-timeline">
+          <!-- Step 1 -->
+          <div class="timeline-step fade-up">
+            <div class="timeline-number">01</div>
+            <div class="timeline-card">
+              <h3>Choose Collection</h3>
+              <p>Explore our premium pre-curated catalogues online or consult with our designers for custom concepts.</p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="timeline-step fade-up" style="transition-delay: 0.1s;">
+            <div class="timeline-number">02</div>
+            <div class="timeline-card">
+              <h3>Personalise</h3>
+              <p>Custom-tailor elements, pick gold monograms, choose fabrics, and submit calligraphy greeting texts.</p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="timeline-step fade-up" style="transition-delay: 0.2s;">
+            <div class="timeline-number">03</div>
+            <div class="timeline-card">
+              <h3>Handcrafted by Experts</h3>
+              <p>Our Chandigarh artisans assemble and organize each partition with utmost precision and care.</p>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="timeline-step fade-up" style="transition-delay: 0.3s;">
+            <div class="timeline-number">04</div>
+            <div class="timeline-card">
+              <h3>Luxury Packaging</h3>
+              <p>Boxes are wrapped in textured papers, tied with dynamic satin ribbons, and garnished with fresh floristry.</p>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="timeline-step fade-up" style="transition-delay: 0.4s;">
+            <div class="timeline-number">05</div>
+            <div class="timeline-card">
+              <h3>Delivered with Care</h3>
+              <p>Securely packed in shock-absorbent outer layers and express-shipped directly to your recipient's doorstep.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="section-padding" id="best-sellers">
+      <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end;">
+          <div>
+            <span class="hero-tagline">Client Favorites</span>
+            <h2 style="text-align: left; margin: 0;">Our Best Sellers</h2>
+          </div>
+          <!-- Desktop Carousel navigation arrows -->
+          <div class="carousel-controls" aria-hidden="true">
+            <button class="carousel-btn" id="carouselPrev" aria-label="Previous Products">&#8592;</button>
+            <button class="carousel-btn" id="carouselNext" aria-label="Next Products">&#8594;</button>
+          </div>
+        </div>
+        <div class="gold-divider" style="margin-left: 0;"></div>
+
+        <div class="carousel-outer">
+          <div class="carousel-scroller" id="carouselScroller">
+            <!-- Product 1 -->
+            <div class="carousel-item">
+              <article class="product-card">
+                <div class="product-img-wrapper">
+                  <span class="product-tag">Royal Choice</span>
+                  <img class="product-img" src="assets/images/collection_wedding.png" alt="Shahi Wedding Hamper Tray with gold bowls and dry fruits" loading="lazy" width="360" height="360">
+                </div>
+                <div class="product-info">
+                  <div class="product-meta">
+                    <h3 class="product-title">The Shahi Wedding Hamper</h3>
+                    <span class="product-price">₹7,800</span>
+                  </div>
+                  <p class="product-desc">A velvet-lined tray showcasing handcrafted brass bowls, organic almonds, premium saffron jar, and custom greetings.</p>
+                  <div class="product-actions">
+                    <a href="#contact" class="btn btn-primary btn-ripple btn-block" style="padding:0.6rem;">Order Now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="carousel-item">
+              <article class="product-card">
+                <div class="product-img-wrapper">
+                  <span class="product-tag">Executive Choice</span>
+                  <img class="product-img" src="assets/images/collection_corporate.png" alt="Imperial Corporate Case in cloth green wrapping" loading="lazy" width="360" height="360">
+                </div>
+                <div class="product-info">
+                  <div class="product-meta">
+                    <h3 class="product-title">The Imperial Corporate Case</h3>
+                    <span class="product-price">₹4,200</span>
+                  </div>
+                  <p class="product-desc">Linen cloth box carrying a gold metal executive pen, premium leather notebook organizer, and artisan dark truffles.</p>
+                  <div class="product-actions">
+                    <a href="#contact" class="btn btn-primary btn-ripple btn-block" style="padding:0.6rem;">Order Now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="carousel-item">
+              <article class="product-card">
+                <div class="product-img-wrapper">
+                  <span class="product-tag">Bespoke Keepsake</span>
+                  <img class="product-img" src="assets/images/collection_personalised.png" alt="Monogrammed walnut box with keyholder" loading="lazy" width="360" height="360">
+                </div>
+                <div class="product-info">
+                  <div class="product-meta">
+                    <h3 class="product-title">The Custom Monogram Box</h3>
+                    <span class="product-price">₹5,400</span>
+                  </div>
+                  <p class="product-desc">Solid walnut wood container laser-monogrammed, including a custom leather keyholder and cotton letterpress sheets.</p>
+                  <div class="product-actions">
+                    <a href="#contact" class="btn btn-primary btn-ripple btn-block" style="padding:0.6rem;">Order Now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="carousel-item">
+              <article class="product-card">
+                <div class="product-img-wrapper">
+                  <span class="product-tag">Festive Joy</span>
+                  <img class="product-img" src="assets/images/collection_festive.png" alt="Utsav Festive Tray with brass diyas and local sweets" loading="lazy" width="360" height="360">
+                </div>
+                <div class="product-info">
+                  <div class="product-meta">
+                    <h3 class="product-title">The Utsav Festive Tray</h3>
+                    <span class="product-price">₹3,800</span>
+                  </div>
+                  <p class="product-desc">Wooden traditional block printed platter hosting lit brass diyas, traditional cashew sweets, and dry fruit jars.</p>
+                  <div class="product-actions">
+                    <a href="#contact" class="btn btn-primary btn-ripple btn-block" style="padding:0.6rem;">Order Now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="carousel-item">
+              <article class="product-card">
+                <div class="product-img-wrapper">
+                  <span class="product-tag">Bespoke Rigid</span>
+                  <img class="product-img" src="assets/images/hero_bg.png" alt="Stacked luxury rigid red paper box with gold bow" loading="lazy" width="360" height="360">
+                </div>
+                <div class="product-info">
+                  <div class="product-meta">
+                    <h3 class="product-title">The Classic Riwayat Box</h3>
+                    <span class="product-price">₹2,450</span>
+                  </div>
+                  <p class="product-desc">Our signature deep maroon rigid paper keepsake box, customizable lining, gold satin bow, perfect for medium tokens.</p>
+                  <div class="product-actions">
+                    <a href="#contact" class="btn btn-primary btn-ripple btn-block" style="padding:0.6rem;">Order Now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <!-- Horizontal Scroll Progress Indicator for Mobile Swipe -->
+          <div class="carousel-scrollbar-container" aria-hidden="true">
+            <div class="carousel-scrollbar-fill" id="carouselScrollFill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY (MASONRY) -->
+    <section class="section-padding" style="background-color: var(--color-accent);" id="gallery">
+      <div class="container">
+        <span class="hero-tagline text-center">Visual Stories</span>
+        <h2>Inside Our Boutique</h2>
+        <div class="gold-divider"></div>
+
+        <div class="gallery-grid">
+          <!-- Item 1 -->
+          <div class="gallery-item fade-up" data-img="assets/images/collection_wedding.png" data-caption="Royal Wedding Gifting Tray Curated with Golden Bowls & Floristry">
+            <img src="assets/images/collection_wedding.png" alt="Wedding Hamper Close-up" loading="lazy" width="400" height="400">
+            <div class="gallery-overlay">
+              <h4>Royal Wedding Gifting</h4>
+              <p>Wedding Hampers</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="gallery-item fade-up" data-img="assets/images/collection_corporate.png" data-caption="Premium Corporate Notebook & Executive Stationery Case">
+            <img src="assets/images/collection_corporate.png" alt="Corporate Gifting Case Close-up" loading="lazy" width="400" height="400">
+            <div class="gallery-overlay">
+              <h4>Corporate Executive Cases</h4>
+              <p>Corporate Gifting</p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="gallery-item fade-up" data-img="assets/images/collection_festive.png" data-caption="Utsav Traditional Tray filled with Handcrafted Brass Diyas & Sweets">
+            <img src="assets/images/collection_festive.png" alt="Festive Hamper Close-up" loading="lazy" width="400" height="400">
+            <div class="gallery-overlay">
+              <h4>Festive Celebration Details</h4>
+              <p>Festive Hampers</p>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="gallery-item fade-up" data-img="assets/images/why_us.png" data-caption="Artisan Handcrafting & Wrapping Our Signature Gift Boxes with Gold Ribbons">
+            <img src="assets/images/why_us.png" alt="Artisan packaging details" loading="lazy" width="400" height="500">
+            <div class="gallery-overlay">
+              <h4>Artisan Gift Wrapping</h4>
+              <p>Bespoke Craftsmanship</p>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="gallery-item fade-up" data-img="assets/images/collection_personalised.png" data-caption="Engraved Monogrammed Walnut Wood Gift Keepsake Container">
+            <img src="assets/images/collection_personalised.png" alt="Personalized Keepsake Walnut Box Close-up" loading="lazy" width="400" height="400">
+            <div class="gallery-overlay">
+              <h4>Monogrammed Personalised Box</h4>
+              <p>Personalised Keepsakes</p>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="gallery-item fade-up" data-img="assets/images/hero_bg.png" data-caption="Signature Riwayat Maroon Paper Box Tying with Gold Ribbon on Marble Table">
+            <img src="assets/images/hero_bg.png" alt="Signature Gift Box Close-up" loading="lazy" width="400" height="400">
+            <div class="gallery-overlay">
+              <h4>Signature Riwayat Bow</h4>
+              <p>Luxury Packaging</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIGHTBOX DIALOG -->
+    <dialog class="lightbox-dialog" id="lightbox">
+      <div class="lightbox-content">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="Expanded View">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+    </dialog>
+
+    <!-- TESTIMONIALS -->
+    <section class="section-padding testimonials-section">
+      <div class="container">
+        <span class="hero-tagline text-center">Client Diaries</span>
+        <h2>Stories of Warmth</h2>
+        <div class="gold-divider"></div>
+
+        <div class="testimonial-container">
+          <div class="testimonial-slider" id="testimonialSlider">
+            <!-- Review 1 -->
+            <div class="testimonial-card active">
+              <img class="client-img" src="assets/images/collection_personalised.png" alt="Meera Sen" loading="lazy">
+              <div class="stars" aria-label="5 Star Rating">★★★★★</div>
+              <blockquote class="quote">"We ordered 300 Shahi hampers for my daughter's wedding in Chandigarh. The packaging was so royal, and our guests couldn't stop calling us about the purity of the saffron and the beautiful brass diyas. Riwayat added magic to our celebrations."</blockquote>
+              <div class="client-info">
+                <h4>Meera Sen</h4>
+                <p>Wedding Client • Chandigarh</p>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="testimonial-card">
+              <img class="client-img" src="assets/images/collection_corporate.png" alt="Rohan Singhal" loading="lazy">
+              <div class="stars" aria-label="5 Star Rating">★★★★★</div>
+              <blockquote class="quote">"For our annual corporate awards, we chose Riwayat's executive cases. The leather organizers and custom-engraved pens brought that classic, personalized charm that modern corporate items usually miss. Exceptional customer service."</blockquote>
+              <div class="client-info">
+                <h4>Rohan Singhal</h4>
+                <p>HR Director, Astrea Corp • Delhi NCR</p>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="testimonial-card">
+              <img class="client-img" src="assets/images/why_us.png" alt="Kriti Malhotra" loading="lazy">
+              <div class="stars" aria-label="5 Star Rating">★★★★★</div>
+              <blockquote class="quote">"The craftsmanship is unmatched. You can literally smell the jasmine wax and see the fine details in the gold foil initials. Sending these customized boxes to my family across India was effortless. Truly a premium experience."</blockquote>
+              <div class="client-info">
+                <h4>Kriti Malhotra</h4>
+                <p>Bespoke Gifting Customer • Mumbai</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slider Indicators -->
+          <div class="slider-dots" id="sliderDots">
+            <button class="dot active" aria-label="Slide 1"></button>
+            <button class="dot" aria-label="Slide 2"></button>
+            <button class="dot" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="section-padding" style="background-color: var(--color-bg);">
+      <div class="container">
+        <div class="stats-grid">
+          <!-- Stat 1 -->
+          <div class="stat-item fade-up">
+            <span class="stat-number" data-target="1000">0</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+          <!-- Stat 2 -->
+          <div class="stat-item fade-up" style="transition-delay: 0.1s;">
+            <span class="stat-number" data-target="500">0</span>
+            <span class="stat-label">Wedding Orders</span>
+          </div>
+          <!-- Stat 3 -->
+          <div class="stat-item fade-up" style="transition-delay: 0.2s;">
+            <span class="stat-number" data-target="250">0</span>
+            <span class="stat-label">Corporate Clients</span>
+          </div>
+          <!-- Stat 4 -->
+          <div class="stat-item fade-up" style="transition-delay: 0.3s;">
+            <span class="stat-number" data-target="50">0</span>
+            <span class="stat-label">Luxury Collections</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ (ACCORDION) -->
+    <section class="section-padding" style="background-color: var(--color-accent);" id="faq">
+      <div class="container">
+        <span class="hero-tagline text-center">Answering Queries</span>
+        <h2>Frequently Asked Questions</h2>
+        <div class="gold-divider"></div>
+
+        <div class="faq-container">
+          <!-- FAQ 1 -->
+          <div class="faq-item fade-up">
+            <button class="faq-trigger" aria-expanded="false">
+              Can gifts be fully customized?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-content">
+              <p>Yes, absolutely. We offer complete customization including monogrammed engraving on wooden items, custom cloth wraps matching your wedding theme, bespoke stationery cards, and tailored selection of contents inside the hampers.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item fade-up">
+            <button class="faq-trigger" aria-expanded="false">
+              Do you deliver across India?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-content">
+              <p>Yes, we ship safely to all major Pin Codes across India. We use premium logistics partners and special shock-absorbent outer packaging to ensure the hampers and delicate brass wares reach their destination in pristine condition.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item fade-up">
+            <button class="faq-trigger" aria-expanded="false">
+              What is the minimum order for bulk customization?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-content">
+              <p>For custom logo embossing, leather branding, or specific gift contents, our minimum order quantity starts from 25 hampers. For regular pre-curated collections with personalized tags, there is no minimum quantity requirement.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item fade-up">
+            <button class="faq-trigger" aria-expanded="false">
+              Do you provide corporate gifting packages?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-content">
+              <p>Yes, we specialize in high-end corporate hampers. We provide custom-designed boxes featuring your brand's colors or subtle logo details, including functional high-quality leather goods, fine organic food jars, and eco-friendly products.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item fade-up">
+            <button class="faq-trigger" aria-expanded="false">
+              How far in advance should we book for wedding favors?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-content">
+              <p>For large-scale wedding favors (100+ hampers), we recommend booking at least 4 to 6 weeks in advance. This gives our artisans ample time to procure premium custom raw materials, design tags, and handcraft each box with precision.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section-padding final-cta">
+      <div class="container">
+        <div class="cta-content">
+          <span class="hero-tagline" style="color: var(--color-secondary);">Begin Your Journey</span>
+          <h2 style="font-size: clamp(2rem, 5vw, 3.5rem);">Let's Create Something <span class="gold-text">Beautiful</span> Together</h2>
+          <p>Connect directly with our boutique design specialists to conceptualize and craft hampers that capture the essence of your celebrations.</p>
+          <div class="cta-buttons">
+            <a href="tel:8360136709" class="btn btn-secondary btn-ripple" style="border-color: var(--color-white); color: var(--color-white);">Call 8360136709</a>
+            <a href="https://wa.me/918360136709?text=Hello%20Riwayat,%20I%20am%20interested%20in%20custom%20luxury%20hampers." target="_blank" rel="noopener" class="btn btn-primary btn-ripple" style="background-color: var(--color-secondary); color: var(--color-primary);">WhatsApp Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section-padding" id="contact">
+      <div class="container">
+        <span class="hero-tagline text-center">Get in Touch</span>
+        <h2>Contact Our Gifting Suite</h2>
+        <div class="gold-divider"></div>
+
+        <div class="contact-grid">
+          <!-- Left: Information card & Map -->
+          <div class="contact-info-card fade-up">
+            <div class="contact-card-header">
+              <h3>Riwayat Boutique</h3>
+              <p>Consult with our lead brand designers for bulk requirements.</p>
+            </div>
+
+            <!-- Phones -->
+            <div class="contact-detail-item">
+              <div class="contact-icon-wrapper" aria-hidden="true">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.824-1.802-5.176-4.156-6.9-6.9l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                </svg>
+              </div>
+              <div class="contact-text">
+                <h4>Call & WhatsApp</h4>
+                <p><a href="tel:8360136709">8360136709</a></p>
+                <p><a href="tel:8699707945">8699707945</a></p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="contact-detail-item">
+              <div class="contact-icon-wrapper" aria-hidden="true">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                </svg>
+              </div>
+              <div class="contact-text">
+                <h4>Email Enquiry</h4>
+                <p><a href="mailto:concierge@riwayatgifting.com">concierge@riwayatgifting.com</a></p>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-detail-item">
+              <div class="contact-icon-wrapper" aria-hidden="true">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25s-7.5-4.108-7.5-11.25a7.5 7.5 0 1115 0z" />
+                </svg>
+              </div>
+              <div class="contact-text">
+                <h4>Our Studio Location</h4>
+                <p>Made in Chandigarh • Delivered Everywhere</p>
+              </div>
+            </div>
+
+            <!-- Styled Map PlaceHolder using openstreetmap static layout for beautiful luxury rendering -->
+            <div class="map-placeholder">
+              <iframe class="map-placeholder-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d109741.02912911311!2d76.69348873264627!3d30.73506264426543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fed0be66ec96b%3A0xa5ff99f958367199!2sChandigarh!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Map showing Chandigarh location"></iframe>
+            </div>
+          </div>
+
+          <!-- Right: Contact Form -->
+          <div class="contact-form-container fade-up">
+            <span class="hero-tagline">Send an Enquiry</span>
+            <h3 style="color: var(--color-primary); margin-bottom: 1rem;">Let Us Reach Out</h3>
+            
+            <form id="contactForm" action="#" method="POST" novalidate>
+              <div class="form-group" style="margin-bottom: 2rem;">
+                <input type="text" id="formName" class="form-input" placeholder=" " required autocomplete="name">
+                <label for="formName" class="form-label">Full Name</label>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 2rem;">
+                <input type="email" id="formEmail" class="form-input" placeholder=" " required autocomplete="email">
+                <label for="formEmail" class="form-label">Email Address</label>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 2rem;">
+                <input type="tel" id="formPhone" class="form-input" placeholder=" " required autocomplete="tel">
+                <label for="formPhone" class="form-label">Phone Number (WhatsApp preferred)</label>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 2rem;">
+                <input type="text" id="formEvent" class="form-input" placeholder=" ">
+                <label for="formEvent" class="form-label">Occasion / Event (e.g. Wedding, Diwali, Corporate)</label>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 2.5rem;">
+                <textarea id="formMessage" class="form-input" placeholder=" " required></textarea>
+                <label for="formMessage" class="form-label">Tell us about your gifting plans...</label>
+              </div>
+
+              <div class="form-group" style="margin-top: 2rem;">
+                <button type="submit" class="btn btn-primary btn-ripple btn-block">Submit Inquiry</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1 -->
+        <div class="footer-brand">
+          <a href="#home" class="logo-container" style="margin-bottom:1rem;">
+            <img src="assets/images/logo.png" alt="Riwayat Logo" class="brand-logo" style="height: 60px;">
+            <span class="brand-name">RIWAYAT</span>
+          </a>
+          <p>Handcrafting luxury gifts that carry love, warmth & tradition. Curated in Chandigarh, shipped across India.</p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-btn" aria-label="Follow us on Instagram">
+              <svg fill="currentColor" viewBox="0 0 24 24" style="width:18px;height:18px;">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg>
+            </a>
+            <a href="https://wa.me/918360136709" target="_blank" rel="noopener" class="social-btn" aria-label="Chat with us on WhatsApp">
+              <svg fill="currentColor" viewBox="0 0 24 24" style="width:18px;height:18px;">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.16 1.449 4.825 1.451 5.432.003 9.85-4.416 9.854-9.854.002-2.63-1.02-5.101-2.877-6.958C16.588 1.936 14.114 1.01 11.993 1.01c-5.437 0-9.857 4.418-9.86 9.856-.002 1.802.483 3.568 1.408 5.116l-.928 3.39 3.444-.928zm11.36-7.393c-.302-.151-1.785-.88-2.062-.98-.277-.101-.48-.151-.68.151-.2.302-.777.98-.952 1.18-.176.202-.351.227-.654.076-.302-.151-1.277-.47-2.433-1.502-.899-.802-1.506-1.792-1.682-2.094-.176-.302-.019-.465.132-.615.136-.135.302-.351.454-.527.151-.176.201-.302.302-.503.101-.202.05-.378-.026-.529-.076-.151-.68-1.637-.932-2.24-.246-.59-.496-.51-.68-.52-.176-.01-.378-.01-.58-.01-.2 0-.527.076-.803.378-.276.302-1.056 1.031-1.056 2.516 0 1.486 1.081 2.922 1.232 3.123.151.202 2.128 3.25 5.156 4.56.72.311 1.282.497 1.721.637.724.23 1.383.197 1.904.12.58-.087 1.786-.73 2.037-1.435.252-.704.252-1.308.176-1.435-.076-.127-.277-.202-.58-.352z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Enquiry Suite</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-col">
+          <h3>Collections</h3>
+          <ul class="footer-links">
+            <li><a href="#collections">Wedding Hampers</a></li>
+            <li><a href="#collections">Corporate Gifts</a></li>
+            <li><a href="#collections">Personalised Keepsakes</a></li>
+            <li><a href="#collections">Festive Hampers</a></li>
+            <li><a href="#collections">Luxury Gift Boxes</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div class="footer-col">
+          <h3>Reach Out</h3>
+          <ul class="footer-links">
+            <li>Chandigarh Studio, India</li>
+            <li><a href="tel:8360136709">8360136709</a></li>
+            <li><a href="mailto:concierge@riwayatgifting.com">concierge@riwayatgifting.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 RIWAYAT. All Rights Reserved. Crafted with love in Chandigarh.</p>
+        <p><a href="#home" style="color:var(--color-secondary-dark)">Back to Top &uarr;</a></p>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- Mobile Sticky Bottom CTA Bar -->
+  <div class="sticky-bottom-cta" id="stickyBottomCta">
+    <a href="tel:8360136709" class="btn btn-secondary btn-ripple">Call Studio</a>
+    <a href="https://wa.me/918360136709?text=Hello%20Riwayat,%20I%20am%20interested%20in%20custom%20luxury%20hampers." target="_blank" rel="noopener" class="btn btn-primary btn-ripple" style="background-color: #25D366; border-color: #25D366;">WhatsApp Us</a>
+  </div>
+
+
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
